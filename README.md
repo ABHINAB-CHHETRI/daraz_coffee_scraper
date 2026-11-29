@@ -1,6 +1,6 @@
 <div align="center">
 
-# ☕ Daraz Nepal Coffee Market Intelligence
+# ☕ Daraz Nepal Coffee Scraper
 
 **Automated ETL Data Pipeline, Historical Price Warehouse & Interactive Market Analytics Dashboard**
 
